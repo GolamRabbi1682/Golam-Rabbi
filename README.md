@@ -36,4 +36,30 @@ I'm passionate about Artificial Intelligence, Cybersecurity, and developing inte
 
 ---
 ### 💡 Learn | Build | Secure | Innovate 🚀
+## 🛠️ My Technical Skills
+
+### Programming
+- Python
+- Java
+- C / C++
+
+### Artificial Intelligence
+- Machine Learning
+- Data Analysis
+- AI Automation
+
+### Cybersecurity
+- Network Security
+- Ethical Hacking
+- Security Monitoring
+
+### Tools
+- Git & GitHub
+- Linux
+- Visual Studio Code
+- Wireshark
+
+## 🎯 My Career Goal
+
+To become an AI and Cybersecurity Engineer by building intelligent and secure technology solutions.
 
